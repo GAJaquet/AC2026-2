@@ -1,0 +1,12 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1797100936
+behaviors.gd::GDScript::6807241568599423755::1797100855::0::1::::<>RefCounted<><>0<>0<><>::
+deaths.gd::GDScript::5440770527691799463::1797100855::0::1::::<>RefCounted<><>0<>0<><>::
+emitters.gd::GDScript::4801504645870849121::1797100855::0::1::::<>RefCounted<><>0<>0<><>::
+main.gd::GDScript::2963679127799942107::1797100855::0::1::::<>Node2D<><>0<>0<><>::
+main.tscn::PackedScene::-1::1797100855::0::1::::<><><>0<>0<><>::res://main.gd<>res://particle_system.gd
+particle.gd::GDScript::8856038722012370731::1797100855::0::1::::<>RefCounted<><>0<>0<><>::
+particle_system.gd::GDScript::5943069899080189667::1797100855::0::1::::<>Node2D<><>0<>0<><>::
+README.md::TextFile::-1::1797100855::0::1::::<><><>0<>0<><>::
+::res://tests/::1797100855
+run_tests.gd::GDScript::4066408747960752326::1797100855::0::1::::<>SceneTree<><>0<>0<><>::
