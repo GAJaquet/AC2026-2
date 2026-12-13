@@ -1,0 +1,16 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1797109487
+easing.gd::GDScript::90736343888813920::1797109458::0::1::::<>RefCounted<><>0<>0<><>::
+enemy.gd::GDScript::5569924729486796197::1797109458::0::1::::<>RefCounted<><>0<>0<><>::
+game.gd::GDScript::6737147533942742328::1797109458::0::1::::<>Node2D<><>0<>0<><>::
+main.gd::GDScript::9022737814423800377::1797109458::0::1::::<>Node2D<><>0<>0<><>::
+main.tscn::PackedScene::-1::1797109458::0::1::::<><><>0<>0<><>::res://main.gd<>res://game.gd
+mapping.gd::GDScript::7459965898992268155::1797109458::0::1::::<>RefCounted<><>0<>0<><>::
+README.md::TextFile::-1::1797109458::0::1::::<><><>0<>0<><>::
+spectrum_analyzer.gd::GDScript::6892872329393565793::1797109458::0::1::::<>RefCounted<><>0<>0<><>::
+trajectory.gd::GDScript::6633209538389308788::1797109458::0::1::::<>RefCounted<><>0<>0<><>::
+::res://music/::1797109458
+demo.wav::AudioStreamWAV::4051742934346998601::1797109458::1797109488::1::::<><><>0<>0<>017c0cdfb2ccc4defbada499d70d73ef<>res://.godot/imported/demo.wav-513189df70649ed2daa2f87c3bbcc8ff.sample::
+::res://tests/::1797109458
+run_tests.gd::GDScript::527777134911414381::1797109458::0::1::::<>SceneTree<><>0<>0<><>::
+::res://tools/::1797109458
