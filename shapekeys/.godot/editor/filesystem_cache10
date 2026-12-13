@@ -1,0 +1,10 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1797166220
+main.gd::GDScript::1558970521710157688::1797166192::0::1::::<>Node3D<><>0<>0<><>::
+main.tscn::PackedScene::-1::1797166192::0::1::::<><><>0<>0<><>::res://main.gd<>res://models/suzanne.glb
+README.md::TextFile::-1::1797166192::0::1::::<><><>0<>0<><>::
+::res://models/::1797166192
+suzanne.fbx::PackedScene::6648735790445751954::1797166192::1797166222::1::::<><><>0<>0<>453d0eabb522b217291dad55d10786af<>res://.godot/imported/suzanne.fbx-c3ecf37aa578c81439f5531b17877cf6.scn::
+suzanne.glb::PackedScene::1025038571692830157::1797166192::1797166222::1::::<><><>0<>0<>0606b9359102218fbbbb639f38997955<>res://.godot/imported/suzanne.glb-828299d644000fca0fe82a9fe4abc73e.scn::
+::res://tests/::1797166192
+run_tests.gd::GDScript::7197118138042695434::1797166192::0::1::::<>SceneTree<><>0<>0<><>::
