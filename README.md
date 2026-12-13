@@ -9,6 +9,7 @@ Projetos Entregues:
 Exercício 1 - Trajetória com Curva Paramétrica
 Exercício 2 - Sistemas de Partículas
 Exercicio 4 - Animação por Esqueleto
+Trabalho GRAU A
 Exercício 5 - Pesquisa sobre Rigging Facial
 Exercício 6 - Estudo Dirigido sobre Animação Comportamental
 Trabalho do Grau B
